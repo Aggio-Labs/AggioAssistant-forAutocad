@@ -1,4 +1,4 @@
-# Aggio Assistant pour AutoCAD
+# AggioAssistant pour AutoCAD
 
 [![Dernière version](https://img.shields.io/github/v/release/Aggio-Labs/AggioAssistant-forAutocad?label=T%C3%A9l%C3%A9charger)](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest)
 [![Guide de l'utilisateur](https://img.shields.io/badge/Docs-Guide%20de%20l'utilisateur-f08927)](https://aggio-labs.github.io/AggioAssistant-forAutocad.docs/fr/index.html)
@@ -6,12 +6,12 @@
 
 [English](README.md) | **Français**
 
-Aggio Assistant est un plug-in gratuit pour AutoCAD qui vous permet d'interroger **Claude** sur AutoCAD, AutoLISP et votre dessin, dans une palette à côté. Il lit le dessin, et ne le modifie pour vous qu'une fois chaque changement approuvé, annulé par un seul `U`.
+AggioAssistant est un plug-in gratuit pour AutoCAD qui vous permet d'interroger **Claude** sur AutoCAD, AutoLISP et votre dessin, dans une palette à côté. Il lit le dessin, et ne le modifie pour vous qu'une fois chaque changement approuvé, annulé par un seul `U`.
 
 > [!WARNING]
-> **Aggio Assistant est en plein développement.** Il peut changer d'une version à l'autre, et certaines choses peuvent ne pas marcher comme décrit. Si vous l'installez, c'est à vos risques.
+> **AggioAssistant est en plein développement.** Il peut changer d'une version à l'autre, et certaines choses peuvent ne pas marcher comme décrit. Si vous l'installez, c'est à vos risques.
 
-**[Télécharger Aggio Assistant](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest)** &nbsp;·&nbsp; **[Lire le Guide de l'utilisateur](https://aggio-labs.github.io/AggioAssistant-forAutocad.docs/fr/index.html)**
+**[Télécharger AggioAssistant](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest)** &nbsp;·&nbsp; **[Lire le Guide de l'utilisateur](https://aggio-labs.github.io/AggioAssistant-forAutocad.docs/fr/index.html)**
 
 &nbsp;
 
@@ -32,13 +32,13 @@ Aggio Assistant est un plug-in gratuit pour AutoCAD qui vous permet d'interroger
 
 1. Fermez AutoCAD.
 2. Téléchargez `AggioLabsAssistant-AutoCAD-Setup-<version>.exe` depuis la [dernière version](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest) et lancez-le. Il s'installe pour votre utilisateur Windows seulement, sans droits d'administrateur.
-3. Démarrez AutoCAD. S'il demande s'il faut charger Aggio Assistant, choisissez **Toujours charger**.
+3. Démarrez AutoCAD. S'il demande s'il faut charger AggioAssistant, choisissez **Toujours charger**.
 
 Windows peut avertir d'un éditeur inconnu (le setup n'est pas encore signé) : cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
 
 ## Premiers pas
 
-Ouvrez l'onglet **Aggio Assistant** du ruban et cliquez sur **Aggio Assistant**, ou tapez `AGLBASSISTANT`. La première fois, la palette propose d'installer Claude Code, puis de vous connecter.
+Ouvrez l'onglet **AggioAssistant** du ruban et cliquez sur **AggioAssistant**, ou tapez `AGLBASSISTANT`. La première fois, la palette propose d'installer Claude Code, puis de vous connecter.
 
 | Commande | Ce qu'elle fait |
 | --- | --- |
@@ -52,7 +52,7 @@ Ouvrez l'onglet **Aggio Assistant** du ruban et cliquez sur **Aggio Assistant**,
 
 ## Désinstaller
 
-Désinstallez Aggio Assistant depuis **Paramètres > Applications** de Windows. Il retire le plug-in, sa dernière conversation et ses réglages. Claude Code et votre compte Claude restent.
+Désinstallez AggioAssistant depuis **Paramètres > Applications** de Windows. Il retire le plug-in, sa dernière conversation et ses réglages. Claude Code et votre compte Claude restent.
 
 ## Aide et idées
 
@@ -67,4 +67,4 @@ Vous voulez lire le code, le construire, ou essayer les derniers changements par
 
 ## Licence
 
-Aggio Assistant est un logiciel libre d'Aggio Labs, publié sous la [GNU GPL v3](LICENSE). Claude et Claude Code sont des produits d'Anthropic, utilisés sous votre propre compte et vos propres conditions.
+AggioAssistant est un logiciel libre d'Aggio Labs, publié sous la [GNU GPL v3](LICENSE). Claude et Claude Code sont des produits d'Anthropic, utilisés sous votre propre compte et vos propres conditions.
