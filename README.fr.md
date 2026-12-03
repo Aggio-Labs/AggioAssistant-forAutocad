@@ -31,7 +31,7 @@ AggioAssistant est un plug-in gratuit pour AutoCAD qui vous permet d'interroger 
 ## Installer
 
 1. Fermez AutoCAD.
-2. Téléchargez `AggioLabsAssistant-AutoCAD-Setup-<version>.exe` depuis la [dernière version](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest) et lancez-le. Il s'installe pour votre utilisateur Windows seulement, sans droits d'administrateur.
+2. Téléchargez `AggioAssistant-forAutocad-Setup-<version>.exe` depuis la [dernière version](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest) et lancez-le. Il s'installe pour votre utilisateur Windows seulement, sans droits d'administrateur.
 3. Démarrez AutoCAD. S'il demande s'il faut charger AggioAssistant, choisissez **Toujours charger**.
 
 Windows peut avertir d'un éditeur inconnu (le setup n'est pas encore signé) : cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
