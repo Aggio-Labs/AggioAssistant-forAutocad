@@ -1,4 +1,4 @@
-# Aggio Assistant for AutoCAD
+# AggioAssistant for AutoCAD
 
 [![Latest release](https://img.shields.io/github/v/release/Aggio-Labs/AggioAssistant-forAutocad?label=Download)](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest)
 [![User Guide](https://img.shields.io/badge/Docs-User%20Guide-f08927)](https://aggio-labs.github.io/AggioAssistant-forAutocad.docs/)
@@ -6,12 +6,12 @@
 
 **English** | [Français](README.fr.md)
 
-Aggio Assistant is a free plug-in for AutoCAD that lets you ask **Claude** about AutoCAD, AutoLISP and your drawing, in a palette beside it. It reads the drawing, and changes it for you only once you approve each change, undone with one `U`.
+AggioAssistant is a free plug-in for AutoCAD that lets you ask **Claude** about AutoCAD, AutoLISP and your drawing, in a palette beside it. It reads the drawing, and changes it for you only once you approve each change, undone with one `U`.
 
 > [!WARNING]
-> **Aggio Assistant is under heavy development.** It may change from one version to the next, and some things may not work as described. If you install it, you do so at your own risk.
+> **AggioAssistant is under heavy development.** It may change from one version to the next, and some things may not work as described. If you install it, you do so at your own risk.
 
-**[Download Aggio Assistant](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest)** &nbsp;·&nbsp; **[Read the User Guide](https://aggio-labs.github.io/AggioAssistant-forAutocad.docs/)**
+**[Download AggioAssistant](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest)** &nbsp;·&nbsp; **[Read the User Guide](https://aggio-labs.github.io/AggioAssistant-forAutocad.docs/)**
 
 &nbsp;
 
@@ -31,14 +31,14 @@ Aggio Assistant is a free plug-in for AutoCAD that lets you ask **Claude** about
 ## Install
 
 1. Close AutoCAD.
-2. Download `AggioLabsAssistant-AutoCAD-Setup-<version>.exe` from the [latest release](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest) and run it. It installs for your Windows user only, without admin rights.
-3. Start AutoCAD. If it asks whether to load Aggio Assistant, choose **Always Load**.
+2. Download `AggioAssistant-forAutocad-Setup-<version>.exe` from the [latest release](https://github.com/Aggio-Labs/AggioAssistant-forAutocad/releases/latest) and run it. It installs for your Windows user only, without admin rights.
+3. Start AutoCAD. If it asks whether to load AggioAssistant, choose **Always Load**.
 
 Windows may warn about an unknown publisher (the setup is not signed yet): click **More info**, then **Run anyway**.
 
 ## Getting Started
 
-Open the **Aggio Assistant** tab of the ribbon and click **Aggio Assistant**, or type `AGLBASSISTANT`. The first time, the palette offers to install Claude Code, then to sign in.
+Open the **AggioAssistant** tab of the ribbon and click **AggioAssistant**, or type `AGLBASSISTANT`. The first time, the palette offers to install Claude Code, then to sign in.
 
 | Command | What it does |
 | --- | --- |
@@ -52,7 +52,7 @@ Open the **Aggio Assistant** tab of the ribbon and click **Aggio Assistant**, or
 
 ## Uninstall
 
-Uninstall Aggio Assistant from Windows **Settings > Apps**. It removes the plug-in, its last conversation and its settings. Claude Code and your Claude account stay.
+Uninstall AggioAssistant from Windows **Settings > Apps**. It removes the plug-in, its last conversation and its settings. Claude Code and your Claude account stay.
 
 ## Help And Ideas
 
@@ -67,4 +67,4 @@ Want to read the code, build it, or try the latest changes with a `git pull`? He
 
 ## Licence
 
-Aggio Assistant is free software by Aggio Labs, released under the [GNU GPL v3](LICENSE). Claude and Claude Code are products of Anthropic, used under your own account and terms.
+AggioAssistant is free software by Aggio Labs, released under the [GNU GPL v3](LICENSE). Claude and Claude Code are products of Anthropic, used under your own account and terms.
